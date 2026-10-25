@@ -1,0 +1,23 @@
+:root {
+  --yellow: #ffd400; --ink: #15171c; --bg: #fffbea; --muted: #5d5a4c; --line: #e8dfb8; --link: #1f5fbf;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #15171c; --ink: #f4f1e2; --muted: #b3ae98; --line: #343640; --link: #7fb2ff; }
+  header.band { background: #23252c; color: var(--yellow); }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.7 "Sarabun", "Leelawadee UI", Tahoma, -apple-system, sans-serif; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+header.band { background: var(--yellow); color: #15171c; padding: 40px 0 32px; }
+header.band a { color: inherit; }
+.eyebrow { font-weight: 700; letter-spacing: .04em; margin: 0 0 8px; font-size: 14px; }
+h1 { font-size: clamp(32px, 7vw, 52px); line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 22px; margin: 0 0 8px; }
+section { padding: 28px 0 4px; border-bottom: 1px solid var(--line); }
+section:last-child { border-bottom: 0; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 1.3em; }
+li { margin-bottom: 6px; }
+a { color: var(--link); }
+footer { padding: 32px 16px 48px; color: var(--muted); font-size: 14px; }
